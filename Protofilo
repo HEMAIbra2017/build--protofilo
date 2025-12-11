@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shakhriyor Portfolio</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        .header {
+            background: #111;
+            color: #fff;
+            padding: 40px 0;
+        }
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+        .links a {
+            display: block;
+            margin: 15px;
+            padding: 15px;
+            background: #fff;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #111;
+            font-weight: bold;
+            width: 80%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>Shakhriyor Asrokulov</h1>
+        <p>Frontend Developer | Designer</p>
+        <img src="profile.jpg" alt="Rasm">
+    </div>
+
+    <div class="links">
+        <a href="https://t.me/ShakhriyorAsrokulov" target="_blank">Telegram</a>
+        <a href="https://www.instagram.com/asrokulovv" target="_blank">Instagram</a>
+    </div>
+
+</body>
+</html>
